@@ -8,7 +8,8 @@ __pycache__/
 *.pyc
 
 # FAISS
-faiss_index/
+faiss_index/*
+!faiss_index/.gitkeep
 
 # VS Code
 .vscode/
